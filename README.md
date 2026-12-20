@@ -146,6 +146,8 @@ Each route should still be tested against the provider docs, terms, pricing, rat
 
 ## Routing And Migration
 
+- [SealedIn](https://sealedin.ai/docs) - Configure a privacy-focused OpenAI-compatible router with no registration, uncensored models and abliterated routes; inference is prepaid and MCP discovery is free.
+
 - [OpenAI-Compatible Routing Cookbook](https://github.com/vivian254338489/openai-compatible-routing-cookbook) - task routing, fallback, custom base URLs, SDK migration, security checks.
 - [TKEN OpenAI-Compatible Examples](https://github.com/vivian254338489/tken-openai-compatible-examples) - Node.js, Python, and cURL examples.
 - [OpenAI-Compatible Provider Switch Checklist](https://github.com/vivian254338489/openai-compatible-provider-switch-checklist) - offline migration checklist for base URL changes, SDK env vars, model aliases, route support, and rollback.
